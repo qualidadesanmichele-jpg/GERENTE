@@ -1,0 +1,27 @@
+{
+  "hospital_name": "Hospital São Lucas",
+  "users": [
+    {
+      "id": "u1",
+      "username": "superadmin",
+      "password": "superpass",
+      "name": "Super Admin",
+      "role": "superadmin"
+    },
+    {
+      "id": "u2",
+      "username": "admin1",
+      "password": "adminpass",
+      "name": "Admin 1",
+      "role": "admin"
+    },
+    {
+      "id": "t1",
+      "username": "tech1",
+      "password": "techpass",
+      "name": "Técnico 1",
+      "role": "technician"
+    }
+  ],
+  "tickets": []
+}
